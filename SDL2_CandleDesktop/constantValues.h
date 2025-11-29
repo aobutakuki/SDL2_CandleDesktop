@@ -1,0 +1,11 @@
+const int SCREEN_WIDTH = 640;
+const int SCREEN_HEIGHT = 480;
+
+const int SPRITE_SIZE = 128;
+
+const int LIGHT_BRIGHTNESS = 140;
+
+const int ANIMATION_SPEED_MS = 200;
+
+const int CANDLE_SPRITE_OFFSET_X = 64;
+const int CANDLE_SPRITE_OFFSET_Y = 80;
